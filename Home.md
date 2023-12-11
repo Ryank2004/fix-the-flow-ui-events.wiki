@@ -1,5 +1,16 @@
 Welkom op mijn wiki van de deeltaak fix-the-flow-ui-events
 
-Op websites zijn veel verschillende vormen van interactie met gebruikers mogelijk. Deze worden UI Events genoemd en logischerwijs heet de verzameling van al die vormen van interactie de UI Events API. Als frontender wordt je geacht deze API te beheersen. 
+Op websites zijn veel verschillende vormen van interactie met gebruikers mogelijk. Deze worden UI Events genoemd en logischerwijs heet de verzameling van al die vormen van interactie de UI Events API. Als frontender wordt je geacht deze API te beheersen. In deze opdracht maak ik verschillende interacties met JavaScript en werk volgens de DLC.
 
-<img width="532" alt="Screenshot 2023-12-11 at 11 26 05" src="https://github.com/Ryank2004/fix-the-flow-ui-events/assets/25478764/0d2eb5c3-1a80-4cd6-8f3b-8681fab09e17">
+<img width="632" alt="Screenshot 2023-12-11 at 11 26 05" src="https://github.com/Ryank2004/fix-the-flow-ui-events/assets/25478764/0d2eb5c3-1a80-4cd6-8f3b-8681fab09e17">
+
+<br>
+**Analyseren**
+Voor de eerste knop ging ik me goed inlezen over UI events. Ik bekeek ook eerst even de voorbeeld knop van Justus om te begrijpen hoe het in elkaar zat. Daaruit snapte ik hoe je de classes kan aanmaken en dan met het Javascript 3 stappenplan kan verbinden met je button.
+stap 1 = wijs een DOM element aan een variabele <br>
+stap 2 = maak een addEventListener aan <br>
+stap 3 = schrijf je functie <br>
+<br>
+
+### Button 1
+
