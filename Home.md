@@ -8,11 +8,11 @@ Deze opdracht is done als:
 * Alle schetsen voor interacties zijn opgenomen in je wiki;
 * Bij elke schets staat een korte beschrijving van de interactie;
 * Bij elke schets staat een korte uitleg hoe je code werkt;
-* Je werk is te bekijken via GitHub Pages;
+* Je werk is te bekijken via GitHub Pages; <br>
 (extra credits!)
 
 * Je hebt interactie experimenten voor alle twintig elementen geïmplementeerd;
-* Je hebt ingewikkelde device-orientation events geïmplementeerd;
+* Je hebt ingewikkelde device-orientation events geïmplementeerd; <br>
 (eeuwige roem)
 
 * Je hebt een shake interactie geïmplementeerd waarmee alle elementen in het scherm naar beneden vallen;
