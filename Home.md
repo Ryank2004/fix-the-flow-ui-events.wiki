@@ -17,8 +17,11 @@ stap 3 = schrijf je functie <br>
 ### Button 1 <br>
 ![IMG_0219](https://github.com/Ryank2004/fix-the-flow-ui-events/assets/25478764/9475973e-ebd2-495b-ac32-787d34fc8419)
 <br>
+<br>
+**Ontwerpen** <br>
 Bij de eerste button ga ik gebruik maken van de 'click' functie.
-Wanneer iemand dan op mijn knop klikt, dan word hij breeder en blijft de tekst in het midden. 
+Wanneer iemand dan op mijn knop klikt, dan word hij breeder en blijft de tekst in het midden. <br>
+**Bouwen** 
 <br>
 
 ### Button 2 & 3<br>
