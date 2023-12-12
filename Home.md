@@ -23,7 +23,21 @@ Bij de eerste button ga ik gebruik maken van de 'click' functie.
 Wanneer iemand dan op mijn knop klikt, dan word hij breeder en blijft de tekst in het midden. <br>
 **Bouwen** 
 <br>
+Voor het bouwen maak ik eerst een CSS class die ik ga toepassen op de button. Die ziet er zo uit: <br>
+```CSS
+.sizeBigger{
+width: 12em;
+text-align: center;
+}
+```
+```JavaScript
+let frontend = document.querySelector('a:nth-of-type(1)')
+console.log("frontend",frontend)
 
+frontend.addEventListener('click', function() {
+  frontend.classList.toggle('sizeBigger')
+})
+```
 ### Button 2 & 3<br>
 ![IMG_0220](https://github.com/Ryank2004/fix-the-flow-ui-events/assets/25478764/01475a84-6b7f-4908-950f-9a7b476ff115)
 
