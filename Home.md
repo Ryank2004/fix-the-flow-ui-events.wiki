@@ -19,8 +19,10 @@ stap 3 = schrijf je functie <br>
 <br>
 <br>
 **Ontwerpen** <br>
+
 Bij de eerste button ga ik gebruik maken van de 'click' functie.
 Wanneer iemand dan op mijn knop klikt, dan word hij breeder en blijft de tekst in het midden. <br>
+
 **Bouwen** 
 <br>
 Voor het bouwen maak ik eerst een CSS class die ik ga toepassen op de button. Die ziet er zo uit: <br>
