@@ -77,5 +77,10 @@ function keyX(event) {
     }
 }
 ```
+![IMG_0221](https://github.com/Ryank2004/fix-the-flow-ui-events/assets/25478764/263edfad-2d13-432a-b68f-dd4e30847ab4)
+![IMG_0222](https://github.com/Ryank2004/fix-the-flow-ui-events/assets/25478764/0479f8db-354f-400e-867f-57772ae118c2)
 
  
+![IMG_0223](https://github.com/Ryank2004/fix-the-flow-ui-events/assets/25478764/5f01a128-04cc-48a7-bcf1-00947bd1c037)
+
+![IMG_0224](https://github.com/Ryank2004/fix-the-flow-ui-events/assets/25478764/d6e970ad-91ed-4945-881d-40ad988972b9)
