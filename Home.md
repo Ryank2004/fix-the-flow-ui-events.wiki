@@ -52,7 +52,30 @@ frontend.addEventListener('click', function() {
 Door de click function, luistert de JavaScript nu naar een klik op de button. Met de toggle event voeg je daarmee een class toe aan de button, deze word dan weer verwijderd bij nog een klik.
 ### Button 2 & 3<br>
 ![IMG_0220](https://github.com/Ryank2004/fix-the-flow-ui-events/assets/25478764/01475a84-6b7f-4908-950f-9a7b476ff115)
+<br>
 
+Hier zie je de schetsen van button 2 & 3. De tweede button veranderd van achtergrondkleur als je de toets 'x' intoetst. Deze veranderd weer terug als je er nog een keer op klikt. <br>
+De derde button gaat met een dubbele click draaien. Eigenlijk hetzelfde als de 'click' functie. <br>
 
+**Bouwen button 2**
+<br>
+
+Bij deze liep ik al snel vast. Het werkte, maar ik moest eerst op de button klikken voordat hij werkte met de 'x' knop.
+Daarom is de addEventListener nu verbonden aan document. Dit betekend dat het hele document focus heeft voor de actie.
+Om een specifieke key te kiezen moet je if (event.key === 'x') typen. Daarna schrijf ik weer een toggle functie voor de achtergrondkleur
+<br>
+```JavaScript
+let design = document.querySelector('a:nth-of-type(2)')
+console.log("design", design)
+
+document.addEventListener('keydown', keyX)
+
+function keyX(event) {
+
+    if (event.key === 'x') {
+        design.classList.toggle('backgroundColor');
+    }
+}
+```
 
  
